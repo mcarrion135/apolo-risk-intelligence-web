@@ -1,0 +1,18 @@
+SAMPLE_CLIENT = {
+    "Edad": 35,
+    "Dependientes": 1,
+    "Ingresos_mensuales_USD": 1000.0,
+    "Gastos_mensuales_USD": 600.0,
+    "Deuda_actual_USD": 2000.0,
+    "Antiguedad_laboral_anios": 4.0,
+    "Creditos_anteriores": 2,
+    "Atrasos_en_pagos": 0,
+    "Utilizacion_credito_pct": 35.0,
+    "Pago_puntual_servicios": "Siempre",
+    "Actividad_billetera_digital": "Media",
+    "Nivel_educativo": "Secundaria",
+    "Ocupacion": "Empleado privado operativo",
+    "Tipo_empleo": "Formal",
+    "Tipo_vivienda": "Arrendada",
+    "Area": "Urbana",
+}
